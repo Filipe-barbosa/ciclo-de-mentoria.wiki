@@ -1,8 +1,8 @@
 Data: 11/09/2020
 
 ### Manter
-- constância de alinhamentos 
 - abordagem dos problemas
+- objetivo do aprendizado daquela sprint
 
 ### Melhorar
 - preciso melhorar minha declaração de variáveis e funções
@@ -10,14 +10,11 @@ Data: 11/09/2020
 - manter o horário da Daily
 
 ### Adicionar
-- objetivo do aprendizado daquela sprint
 
 #### Tarefas Mentor
 - buscar leituras relacionadas a nomenclatura de variáveis e funções
 - procurar material inglês técnico
-- definir objetivo de aprendizado da Sprint
 
 #### Tarefas Mentorando
 - leitura de código (open source Github, projeto do marquinhos)
 - colocar despertador para lembrar da daily (entre 9 e 11)
-- 
