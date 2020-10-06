@@ -7,6 +7,7 @@ Data: 06/10/2020
 ### Melhorar
 - declaração de variáveis e funções
 - manter o horário da Daily
+- criar merge requests bem descritivos
 
 ### Adicionar
 
