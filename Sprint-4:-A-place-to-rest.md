@@ -8,8 +8,10 @@ Data: 06/10/2020
 - declaração de variáveis e funções
 - manter o horário da Daily
 - criar merge requests bem descritivos
+- validação das entregas
 
 ### Adicionar
+- testes automatizados
 
 #### Tarefas Mentor
 
